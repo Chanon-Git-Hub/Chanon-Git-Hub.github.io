@@ -1,11 +1,19 @@
 # Teardrop Attack
+ 
+| รายการ | รายละเอียด |
+|---|---|
+| **ผู้ให้นิยาม** | Akamai, Imperva |
+| **แปลไทย** | Chat GPT, Claude |
+| **ตัวอย่าง** | สถานการณ์โจมตี, ระบบที่เคยโดน, การป้องกัน |
 
-## นิยามตาม [Akamai](https://www.akamai.com/glossary/what-is-a-teardrop-attack)
+---
+
+## ผู้ให้นิยาม [Akamai](https://www.akamai.com/glossary/what-is-a-teardrop-attack)
 
 - An attack in which the attacker sends crafted IP fragments with overlapping offsets and payload lengths to exploit a reassembly flaw, causing the target to malfunction or crash.
 - A type of DoS attack that targets older operating systems which handled overlapping and oversized IP fragments incorrectly.
 
-## นิยามตาม [Imperva](https://www.imperva.com/learn/application-security/ip-fragmentation-attack-teardrop/)
+## ผู้ให้นิยาม [Imperva](https://www.imperva.com/learn/application-security/ip-fragmentation-attack-teardrop/)
 
 - A form of IP fragmentation attack that targets packet reassembly by sending fragments with overlapping offsets, so parts of the packet get overwritten during reassembly.
 
@@ -33,5 +41,3 @@ Claude
 - **ระบบที่เคยโดน:** Windows 3.1x, Windows 95, Windows NT และ Linux kernel รุ่นเก่าก่อนแพตช์ ส่วนระบบปัจจุบันไม่โดนแล้ว
 - **การป้องกัน (Patch Management):** อัปเดต OS ให้ทันสมัยอยู่เสมอ ซึ่งแก้ที่ต้นเหตุ
 - **การป้องกัน (Firewall/IPS Policy):** ตั้งกฎให้ drop fragment ที่ซ้อนทับ เล็กผิดปกติ หรือมี flag ผิดปกติ
-
-ขอความหมาย Teardrop Attack มา 3 ข้อ
