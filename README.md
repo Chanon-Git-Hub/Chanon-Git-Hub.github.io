@@ -6,6 +6,6 @@
 Link -> [Teardrop_Attack](https://Chanon-Git-Hub.github.io/Teardrop_Attack)
 
 ### 2. GitHub Page
-- สร้างหน้าโปรไฟล์ของตัวเองโดยการเขียนไฟล์ Markdown
+- สร้างหน้าโปรไฟล์โดยการเขียนไฟล์ Markdown
 
 Link -> [ยังไม่ได้ทำครับอิอิ](https://Chanon-Git-Hub.github.io/Profile)
