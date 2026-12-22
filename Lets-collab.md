@@ -44,19 +44,19 @@ systemctl restart ssh.socket ssh
 
 `who` บนเซิร์ฟเวอร์แสดงทั้งสามคนที่เชื่อมต่อพร้อมกัน พร้อม IP ต้นทางของแต่ละเครื่อง
 
-![ผลลัพธ์ who บนเซิร์ฟเวอร์](imgs/server-who.png)
+![ผลลัพธ์ who บนเซิร์ฟเวอร์](/server.png)
 
 **pichayachai** · macOS (Terminal)
 
-![pichayachai บน macOS](imgs/pichayachai-who.png)
+![pichayachai บน macOS](/pichayachai.png)
 
 **chanon** · iPadOS (WebSSH)
 
-![chanon บน iPadOS](imgs/chanon-who.png)
+![chanon บน iPadOS](/chanon.png)
 
 **sahasap** · Android (Termius)
 
-![sahasap บน Android](imgs/sahasap-who.jpg)
+![sahasap บน Android](/sahasap.jpg)
 
 ## สมาชิกกลุ่ม CTUK
 
